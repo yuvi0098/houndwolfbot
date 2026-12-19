@@ -1,0 +1,7 @@
+# Houndwolf IG Controller
+
+1. Upload `bot.py` and `requirements.txt` to your GitHub repo.
+2. On Render, set Start Command to `python bot.py` (Background Worker recommended).
+3. Set environment variables: `TG_TOKEN` and `TG_OWNER`.
+4. In Telegram DM with your bot, send `/start` -> sessionid -> IG owner username/ID -> `default` or `30s`.
+5. In Instagram chats (as owner), use `!help`, `!ping`, `!status`, `!reply <text>`, `!swipe <text>`, `!uloop <sec> <text>`, `!stop`.
